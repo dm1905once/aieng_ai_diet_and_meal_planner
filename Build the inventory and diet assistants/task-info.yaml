@@ -12,6 +12,9 @@ files:
   - name: tests.py
     visible: true
     learner_created: false
+  - name: app/services/llm_client.py
+    visible: true
+    learner_created: true
 feedback_link: https://hyperskill.org/projects/530/stages/3090/implement#comment
 status: Unchecked
 record: -1
