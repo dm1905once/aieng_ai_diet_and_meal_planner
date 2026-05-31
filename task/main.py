@@ -1,7 +1,6 @@
 from fastapi import FastAPI
 import asyncio
 from models import InventoryInput, DietInput
-from services.llm_client import LLMClient
 from agents import inventory_agent, diet_agent
 
 app = FastAPI()
