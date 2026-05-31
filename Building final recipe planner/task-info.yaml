@@ -3,14 +3,26 @@ files:
   - name: main.py
     visible: true
     learner_created: false
-  - name: test/__init__.py
+  - name: services/llm_client.py
     visible: true
+    learner_created: false
+  - name: models.py
+    visible: true
+    learner_created: false
+  - name: agents/manager_agent.py
+    visible: true
+    learner_created: false
+  - name: agents/inventory_agent.py
+    visible: true
+    learner_created: false
+  - name: agents/diet_agent.py
+    visible: true
+    learner_created: false
+  - name: test/__init__.py
     learner_created: false
   - name: test/tests.py
-    visible: true
     learner_created: false
   - name: tests.py
-    visible: true
     learner_created: false
 feedback_link: https://hyperskill.org/projects/530/stages/3092/implement#comment
 status: Unchecked
