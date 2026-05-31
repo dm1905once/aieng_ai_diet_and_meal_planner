@@ -8,9 +8,7 @@ app = FastAPI()
 @app.get("/")
 
 async def hello():
-    agent = manager_agent.ManagerAgent()
-    output = agent.run(AskInput(items=["tomato","chicken","spinach"], diet="keto"))
-    print(output)
+    return {"message": "Success!"}
 
 #asyncio.run(hello())
 
