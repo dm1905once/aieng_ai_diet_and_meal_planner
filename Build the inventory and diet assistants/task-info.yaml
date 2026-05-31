@@ -4,17 +4,26 @@ files:
     visible: true
     learner_created: false
   - name: test/__init__.py
-    visible: true
     learner_created: false
   - name: test/tests.py
-    visible: true
     learner_created: false
   - name: tests.py
-    visible: true
     learner_created: false
-  - name: app/services/llm_client.py
+  - name: services/llm_client.py
+    visible: true
+    learner_created: true
+  - name: models.py
+    visible: true
+    learner_created: true
+  - name: agents/diet_agent.py
+    visible: true
+    learner_created: true
+  - name: agents/inventory_agent.py
     visible: true
     learner_created: true
 feedback_link: https://hyperskill.org/projects/530/stages/3090/implement#comment
-status: Unchecked
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 31 May 2026 00:19:09 UTC"
 record: -1
