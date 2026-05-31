@@ -16,6 +16,11 @@ class AskInput(BaseModel):
 class PlanInput(BaseModel):
     base_recipe: str
 
+class RecommendInput(BaseModel):
+    items: List[str]
+    diet: str
+    recipe_count: int
+
 # Responses
 class InventoryResponse(BaseModel):
     usable_items: List[str]
