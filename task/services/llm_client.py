@@ -1,6 +1,6 @@
 import os, dotenv
 from openai import OpenAI
-from models import InventoryResponse, DietResponse
+from models import InventoryResponse, DietResponse, RecipeResponse
 
 dotenv.load_dotenv()
 
@@ -19,6 +19,8 @@ class LLMClient:
             text_format = InventoryResponse
         elif response_type.__qualname__ == "DietResponse":
             text_format = DietResponse
+        elif response_type.__qualname__ == "RecipeResponse":
+            text_format = RecipeResponse
         else:
             raise TypeError(f"Unsupported response type {type(response_type)}")
 

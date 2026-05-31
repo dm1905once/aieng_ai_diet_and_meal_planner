@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 import asyncio
-from models import InventoryInput, DietInput, AskInput
-from agents import inventory_agent, diet_agent, manager_agent
+from models import InventoryInput, DietInput, AskInput, PlanInput
+from agents import inventory_agent, diet_agent, manager_agent, planner_agent
 
 app = FastAPI()
 
@@ -29,3 +29,8 @@ async def post_diet(diet: DietInput):
     agent = diet_agent.DietAgent()
     output = agent.run(diet)
     return output
+
+@app.post("/plan")
+async def post_plan(plan: PlanInput):
+    agent = planner_agent.PlannerAgent()
+    return agent.run(plan)

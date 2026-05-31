@@ -24,6 +24,9 @@ files:
     learner_created: false
   - name: tests.py
     learner_created: false
+  - name: agents/planner_agent.py
+    visible: true
+    learner_created: true
 feedback_link: https://hyperskill.org/projects/530/stages/3092/implement#comment
 status: Unchecked
 record: -1

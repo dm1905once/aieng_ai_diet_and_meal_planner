@@ -13,6 +13,9 @@ class AskInput(BaseModel):
     items: List[str]
     diet: str
 
+class PlanInput(BaseModel):
+    base_recipe: str
+
 # Responses
 class InventoryResponse(BaseModel):
     usable_items: List[str]
@@ -21,3 +24,12 @@ class InventoryResponse(BaseModel):
 class DietResponse(BaseModel):
     compatible_items: List[str]
     suggested_recipe_ideas: List[str]
+
+class RecipeStep(BaseModel):
+    step_number: int
+    instruction: str
+
+class RecipeResponse(BaseModel):
+    title: str
+    ingredients: List[str]
+    steps: List[RecipeStep]
